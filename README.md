@@ -75,6 +75,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/rohanbagadi2005-coder/leetcode/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/rohanbagadi2005-coder/leetcode/tree/master/0278-first-bad-version) |
 ## Newton's Method
 |  |
 | ------- |
@@ -84,4 +85,8 @@
 | ------- |
 | [0584-find-customer-referee](https://github.com/rohanbagadi2005-coder/leetcode/tree/master/0584-find-customer-referee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/rohanbagadi2005-coder/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rohanbagadi2005-coder/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
